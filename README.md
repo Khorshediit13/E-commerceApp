@@ -7,6 +7,7 @@ A native mobile e-commerce application built for Android using Java and Gradle. 
 * **Product Catalog:** Browse through various product categories with detailed views.
 * **Shopping Cart Management:** Add items to the cart, update quantities, or remove items effortlessly.
 * **User Authentication:** Secure login and registration workflow for users.
+* **SSLCommerz Payment Gateway Integration:** Secure online payment processing via SSLCommerz supporting credit/debit cards, mobile banking (bKash, Nagad, Rocket), and net banking.
 * **Checkout System:** User-friendly order placement and summary confirmation.
 * **Responsive UI:** Clean and interactive user interface designed for modern Android devices.
 
@@ -14,6 +15,7 @@ A native mobile e-commerce application built for Android using Java and Gradle. 
 
 * **Language:** Java
 * **Platform:** Android SDK
+* **Payment Gateway:** SSLCommerz
 * **Build System:** Gradle
 * **IDE:** Android Studio
 
